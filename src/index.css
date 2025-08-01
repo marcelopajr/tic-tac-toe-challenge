@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+body,
+.min-h-screen {
+  background-color: var(--color-bg);
+}
+
+@keyframes deplete {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+.timer-bar-animate {
+  animation: deplete 5s linear forwards;
+}
